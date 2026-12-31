@@ -26,3 +26,8 @@ def redaktor(spisok, **kwargs):
 def sum_m(m1, m2):
     """Складывает две матрицы."""
     return [[m1[i][j] + m2[i][j] for j in range(len(m1[0]))] for i in range(len(m1))]
+
+
+print(raschet(v=10, t=5))
+print(redaktor({"математика": 4, "информатика": 5}, математика=5))
+print(sum_m([[1, 2], [3, 4]], [[5, 6], [7, 8]]))
